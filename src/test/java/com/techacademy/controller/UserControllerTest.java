@@ -83,11 +83,11 @@ class UserControllerTest {
         assertEquals("キラメキ太郎", user1.getName());
         
         User user2 = userlist.get(1);
-        assertEquals(2, user1.getId());
+        assertEquals(2, user2.getId());
         assertEquals("キラメキ次郎", user2.getName());
         
         User user3 = userlist.get(2);
-        assertEquals(3, user1.getId());
+        assertEquals(3, user3.getId());
         assertEquals("キラメキ花子", user3.getName());
     }
 }
